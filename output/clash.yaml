@@ -1,5 +1,5 @@
 # Clash Meta (Mihomo) Config - Free Proxy List
-# Updated: 2026-12-17 13:40 UTC
+# Updated: 2026-12-17 18:51 UTC
 # Validated: 50 nodes (sorted by latency)
 
 mixed-port: 7890
@@ -31,190 +31,190 @@ proxies:
     type: socks5
     server: 198.199.86.11
     port: 1080
-  - name: "HTTP-5"
-    type: http
-    server: 159.203.61.169
-    port: 80
-  - name: "SOCKS5-6"
+  - name: "SOCKS5-5"
     type: socks5
     server: 209.97.150.167
     port: 1080
+  - name: "HTTP-6"
+    type: http
+    server: 159.203.61.169
+    port: 80
   - name: "SOCKS5-7"
     type: socks5
     server: 159.203.61.169
     port: 1080
   - name: "HTTP-8"
     type: http
+    server: 134.209.29.120
+    port: 8080
+  - name: "HTTP-9"
+    type: http
     server: 138.68.60.8
     port: 80
-  - name: "HTTP-9"
+  - name: "HTTP-10"
     type: http
     server: 145.220.227.2
     port: 3128
-  - name: "HTTP-10"
-    type: http
-    server: 145.220.227.24
-    port: 8080
   - name: "HTTP-11"
     type: http
-    server: 134.209.29.120
-    port: 8080
+    server: 181.233.89.119
+    port: 999
   - name: "HTTP-12"
     type: http
-    server: 116.203.139.209
-    port: 3128
+    server: 186.96.97.203
+    port: 999
   - name: "HTTP-13"
     type: http
-    server: 201.77.108.72
-    port: 999
+    server: 128.140.113.110
+    port: 8081
   - name: "HTTP-14"
     type: http
     server: 161.35.70.249
     port: 80
   - name: "HTTP-15"
     type: http
-    server: 128.140.113.110
-    port: 8081
-  - name: "SOCKS5-16"
-    type: socks5
-    server: 45.61.188.134
-    port: 44499
-  - name: "HTTP-17"
-    type: http
     server: 65.108.159.129
     port: 8081
-  - name: "SOCKS5-18"
-    type: socks5
-    server: 138.68.60.8
-    port: 1080
-  - name: "HTTP-19"
-    type: http
-    server: 185.15.198.18
-    port: 35035
-  - name: "HTTP-20"
-    type: http
-    server: 45.155.125.166
-    port: 17391
-  - name: "HTTP-21"
+  - name: "HTTP-16"
     type: http
     server: 85.100.43.172
     port: 3129
-  - name: "HTTP-22"
+  - name: "HTTP-17"
     type: http
-    server: 194.182.187.78
-    port: 3128
-  - name: "HTTP-23"
+    server: 45.155.125.166
+    port: 17391
+  - name: "HTTP-18"
+    type: http
+    server: 185.15.198.18
+    port: 35035
+  - name: "SOCKS5-19"
+    type: socks5
+    server: 138.68.60.8
+    port: 1080
+  - name: "HTTP-20"
     type: http
     server: 139.162.78.109
     port: 8080
-  - name: "HTTP-24"
-    type: http
-    server: 185.195.254.72
-    port: 5432
-  - name: "SOCKS5-25"
+  - name: "SOCKS5-21"
     type: socks5
     server: 134.209.29.120
     port: 1080
+  - name: "HTTP-22"
+    type: http
+    server: 116.203.139.209
+    port: 3128
+  - name: "HTTP-23"
+    type: http
+    server: 31.131.248.48
+    port: 3129
+  - name: "HTTP-24"
+    type: http
+    server: 176.111.37.5
+    port: 39811
+  - name: "SOCKS5-25"
+    type: socks5
+    server: 144.24.171.189
+    port: 555
   - name: "HTTP-26"
+    type: http
+    server: 185.195.254.72
+    port: 5432
+  - name: "HTTP-27"
     type: http
     server: 185.186.143.190
     port: 9001
-  - name: "SOCKS5-27"
-    type: socks5
-    server: 145.220.227.67
-    port: 8080
   - name: "HTTP-28"
     type: http
-    server: 195.250.92.58
+    server: 45.194.41.231
     port: 8080
   - name: "HTTP-29"
     type: http
-    server: 190.110.34.20
-    port: 999
+    server: 45.194.41.103
+    port: 8080
   - name: "HTTP-30"
     type: http
-    server: 85.104.123.176
-    port: 808
+    server: 77.42.95.221
+    port: 8888
   - name: "HTTP-31"
     type: http
-    server: 200.107.142.37
-    port: 3128
+    server: 45.70.52.248
+    port: 8080
   - name: "HTTP-32"
     type: http
-    server: 176.208.93.34
-    port: 8989
-  - name: "SOCKS5-33"
-    type: socks5
-    server: 161.35.70.249
-    port: 1080
+    server: 139.59.1.14
+    port: 80
+  - name: "HTTP-33"
+    type: http
+    server: 128.199.202.122
+    port: 3128
   - name: "HTTP-34"
     type: http
     server: 88.249.59.117
     port: 3310
   - name: "HTTP-35"
     type: http
-    server: 128.199.202.122
-    port: 3128
+    server: 154.201.127.230
+    port: 8080
   - name: "HTTP-36"
     type: http
     server: 52.74.26.202
     port: 8080
   - name: "HTTP-37"
     type: http
-    server: 123.57.213.24
-    port: 3539
+    server: 85.104.123.176
+    port: 808
   - name: "HTTP-38"
     type: http
-    server: 103.152.238.39
-    port: 1080
+    server: 8.134.115.60
+    port: 21056
   - name: "HTTP-39"
     type: http
-    server: 151.243.153.157
-    port: 8118
+    server: 212.174.53.16
+    port: 3310
   - name: "HTTP-40"
     type: http
     server: 8.138.217.152
     port: 21001
   - name: "HTTP-41"
     type: http
-    server: 45.198.11.193
-    port: 8282
+    server: 106.14.104.209
+    port: 8080
   - name: "HTTP-42"
     type: http
-    server: 157.10.97.185
+    server: 47.103.30.64
     port: 8080
   - name: "HTTP-43"
     type: http
-    server: 139.59.1.14
-    port: 80
-  - name: "SOCKS5-44"
-    type: socks5
-    server: 31.211.142.115
-    port: 8192
+    server: 103.140.188.144
+    port: 8080
+  - name: "HTTP-44"
+    type: http
+    server: 165.99.151.252
+    port: 8080
   - name: "HTTP-45"
     type: http
-    server: 5.200.72.62
-    port: 3128
+    server: 193.33.157.18
+    port: 8080
   - name: "HTTP-46"
     type: http
-    server: 103.122.66.164
-    port: 3125
+    server: 114.55.168.172
+    port: 8080
   - name: "HTTP-47"
     type: http
-    server: 103.163.13.120
-    port: 3125
-  - name: "SOCKS5-48"
-    type: socks5
-    server: 185.151.86.121
-    port: 3699
+    server: 157.10.156.155
+    port: 1111
+  - name: "HTTP-48"
+    type: http
+    server: 123.57.213.24
+    port: 3539
   - name: "HTTP-49"
     type: http
-    server: 42.96.12.16
-    port: 55555
-  - name: "HTTP-50"
-    type: http
-    server: 180.191.232.80
-    port: 3128
+    server: 39.106.165.196
+    port: 8080
+  - name: "SOCKS5-50"
+    type: socks5
+    server: 109.124.73.231
+    port: 1080
 
 proxy-groups:
   - name: "Proxy"
@@ -226,8 +226,8 @@ proxy-groups:
       - "HTTP-2"
       - "HTTP-3"
       - "SOCKS5-4"
-      - "HTTP-5"
-      - "SOCKS5-6"
+      - "SOCKS5-5"
+      - "HTTP-6"
       - "SOCKS5-7"
       - "HTTP-8"
       - "HTTP-9"
@@ -237,24 +237,24 @@ proxy-groups:
       - "HTTP-13"
       - "HTTP-14"
       - "HTTP-15"
-      - "SOCKS5-16"
+      - "HTTP-16"
       - "HTTP-17"
-      - "SOCKS5-18"
-      - "HTTP-19"
+      - "HTTP-18"
+      - "SOCKS5-19"
       - "HTTP-20"
-      - "HTTP-21"
+      - "SOCKS5-21"
       - "HTTP-22"
       - "HTTP-23"
       - "HTTP-24"
       - "SOCKS5-25"
       - "HTTP-26"
-      - "SOCKS5-27"
+      - "HTTP-27"
       - "HTTP-28"
       - "HTTP-29"
       - "HTTP-30"
       - "HTTP-31"
       - "HTTP-32"
-      - "SOCKS5-33"
+      - "HTTP-33"
       - "HTTP-34"
       - "HTTP-35"
       - "HTTP-36"
@@ -265,13 +265,13 @@ proxy-groups:
       - "HTTP-41"
       - "HTTP-42"
       - "HTTP-43"
-      - "SOCKS5-44"
+      - "HTTP-44"
       - "HTTP-45"
       - "HTTP-46"
       - "HTTP-47"
-      - "SOCKS5-48"
+      - "HTTP-48"
       - "HTTP-49"
-      - "HTTP-50"
+      - "SOCKS5-50"
 
   - name: "Auto"
     type: url-test
@@ -283,8 +283,8 @@ proxy-groups:
       - "HTTP-2"
       - "HTTP-3"
       - "SOCKS5-4"
-      - "HTTP-5"
-      - "SOCKS5-6"
+      - "SOCKS5-5"
+      - "HTTP-6"
       - "SOCKS5-7"
       - "HTTP-8"
       - "HTTP-9"
@@ -294,24 +294,24 @@ proxy-groups:
       - "HTTP-13"
       - "HTTP-14"
       - "HTTP-15"
-      - "SOCKS5-16"
+      - "HTTP-16"
       - "HTTP-17"
-      - "SOCKS5-18"
-      - "HTTP-19"
+      - "HTTP-18"
+      - "SOCKS5-19"
       - "HTTP-20"
-      - "HTTP-21"
+      - "SOCKS5-21"
       - "HTTP-22"
       - "HTTP-23"
       - "HTTP-24"
       - "SOCKS5-25"
       - "HTTP-26"
-      - "SOCKS5-27"
+      - "HTTP-27"
       - "HTTP-28"
       - "HTTP-29"
       - "HTTP-30"
       - "HTTP-31"
       - "HTTP-32"
-      - "SOCKS5-33"
+      - "HTTP-33"
       - "HTTP-34"
       - "HTTP-35"
       - "HTTP-36"
@@ -322,13 +322,13 @@ proxy-groups:
       - "HTTP-41"
       - "HTTP-42"
       - "HTTP-43"
-      - "SOCKS5-44"
+      - "HTTP-44"
       - "HTTP-45"
       - "HTTP-46"
       - "HTTP-47"
-      - "SOCKS5-48"
+      - "HTTP-48"
       - "HTTP-49"
-      - "HTTP-50"
+      - "SOCKS5-50"
 
 rules:
   - GEOIP,CN,DIRECT
